@@ -52,3 +52,14 @@ export function filterOdd(arr) {
     return arr.filter(num => num % 2 !== 0);
 }
 
+/**
+ * Remove duplicate values
+ * @param {Array} arr - Array with possible duplicates
+ * @returns {Array} Array with unique values
+*/
+export function removeDuplicates(arr) {
+    if (!Array.isArray(arr)) {
+        throw new Error("Input must be an array");
+    }
+    return [...new Set(arr)];
+} 
