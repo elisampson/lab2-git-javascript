@@ -19,3 +19,8 @@ William Sampson
 
 ## License 
 MIT
+
+## Features
+- **Math utilities**: Basic arithmetic, factorial, power operations
+- **String utilities**: Reverse, capitalize, palindrome checking
+- **Array utilites**: Sum, average, filtering, duplicate removal
