@@ -31,6 +31,10 @@ describe('Math Functions', () => {
             assert.throws(() => math.sqrt(-4), /Cannot calculate square root of negative number/);
         });
     });
+
+    it('should throw error when adding strings', () => {
+        assert.throws(() => math.add("two", "five"), /Add numbers only/);
+    });
 });
 
 describe('String Module', () => {
